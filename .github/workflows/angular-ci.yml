@@ -26,7 +26,7 @@ jobs:
         run: npm ci
 
       - name: Build Angular application
-        run: npm run
+        run: npm run build
 
       # ADD THIS STEP HERE
       - name: Check Angular build output

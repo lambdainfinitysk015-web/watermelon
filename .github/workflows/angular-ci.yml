@@ -28,6 +28,18 @@ jobs:
       - name: Build Angular application
         run: npm run
 
+      # ADD THIS STEP HERE
+      - name: Check Angular build output
+        run: |
+          echo "Current directory:"
+          pwd
+
+          echo "Generated dist folders:"
+          find . -path './node_modules' -prune -o -type d -name dist -print
+
+          echo "Generated index.html files:"
+          find . -path './node_modules' -prune -o -type f -name index.html -print
+
       - name: Upload Angular build artifact
         uses: actions/upload-artifact@v6
         with:

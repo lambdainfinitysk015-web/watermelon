@@ -26,4 +26,10 @@ jobs:
         run: npm ci
 
       - name: Build Angular application
-        run: npm run build
+        run: npm run
+
+      - name: Upload Angular build artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: angular-build
+          path: dist/watermelon/browser/

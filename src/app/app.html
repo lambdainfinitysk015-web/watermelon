@@ -1,11 +1,35 @@
-<div class="container col-md-6 offset-3">
-  <div id="imageContainer">
-    <div class="row">
-      <div class="col-md-12 text-center mt-5">
-        <h2 class="text-danger">Watermelon - On Vercel</h2>
+<div class="container">
+  <div class="row">
+    <div class="col-md-6">
+      <div id="imageContainer">
+        <div class="row">
+          <div class="col-md-12 text-center mt-5">
+            <h2 class="text-danger">Watermelon - Test Cases</h2>
+          </div>
+          <div class="col-md-12 text-center mt-2">
+            <img src="/images/watermelon.jpg" alt="Profile Image" />
+          </div>
+        </div>
       </div>
-      <div class="col-md-12 text-center mt-2">
-        <img src="/images/watermelon.jpg" alt="Profile Image" />
+    </div>
+
+    <div class="col-md-6">
+      <div class="row mt-3">
+        <div class="col-md-4">
+          <input type="number" placeholder="Enter number 1" #number1 />
+        </div>
+        <div class="col-md-4">
+          <input type="number" placeholder="Enter number 2" #number2 />
+        </div>
+        <div class="col-md-4">
+          <button (click)="calculate(number1.value, number2.value)">Calculate</button>
+        </div>
+      </div>
+
+      <div class="row mt-3">
+        <h3>Addition : {{ sum }}</h3>
+        <h3>Substraction : {{ sub }}</h3>
+        <h3>Multiplication : {{ mul }}</h3>
       </div>
     </div>
   </div>

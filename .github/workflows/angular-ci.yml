@@ -21,6 +21,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps
+
       - name: Run ESLint
         run: npm run lint
 
@@ -32,3 +35,6 @@ jobs:
 
       - name: Security audit
         run: npm audit
+
+      - name: Run E2E tests
+        run: npx playwright test

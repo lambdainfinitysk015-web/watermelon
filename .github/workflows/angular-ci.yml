@@ -26,3 +26,6 @@ jobs:
 
       - name: Run unit tests
         run: npm run testvit:ci
+
+      - name: Security audit
+        run: npm audit

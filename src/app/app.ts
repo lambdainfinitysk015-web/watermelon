@@ -21,7 +21,7 @@ export class App {
   }
 
   mulOfNumbers(x:number, y:number){
-    return x*y
+    return x-y
   }
 
   calculate(a:string, b:string){

@@ -25,7 +25,7 @@ export class App {
   }
 
   getMessage() : string{
-    return "Hello Message"
+    return 10
   }
 
   calculate(a:string, b:string){

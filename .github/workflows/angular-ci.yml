@@ -27,5 +27,8 @@ jobs:
       - name: Run unit tests
         run: npm run testvit:ci
 
+      - name: Run code coverage
+        run: npx vitest run --coverage
+
       - name: Security audit
         run: npm audit

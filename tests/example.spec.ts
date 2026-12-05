@@ -26,7 +26,7 @@ test('should calculate sum, subtraction and multiplication', async ({ page }) =>
   await page.getByRole('button', { name: 'Calculate' }).click();
 
   // Verify results
-  await expect(page.getByText('Addition : 150')).toBeVisible();
+  await expect(page.getByText('Addition : 15')).toBeVisible();
   await expect(page.getByText('Substraction : 5')).toBeVisible();
   await expect(page.getByText('Multiplication : 50')).toBeVisible();
 

@@ -24,6 +24,10 @@ export class App {
     return x*y
   }
 
+  getMessage() : string{
+    return "Hello Message"
+  }
+
   calculate(a:string, b:string){
     const x =Number(a)
     const y = Number(b);

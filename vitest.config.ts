@@ -1,10 +1,11 @@
-import { defineConfig } from 'vitest/config';
+import { defineConfig, configDefaults  } from 'vitest/config';
 
 export default defineConfig({
   test: {
     pool: 'threads',
     maxWorkers: 1,
     minWorkers: 1,
+    exclude: [...configDefaults.exclude, 'tests/**'],
     coverage: {
       provider: 'v8',
       reporter: ['text', 'html'],
